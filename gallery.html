@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="keywords"
+      content="فندق كلاب, رعاية حيوانات, هونج كونج, تربية كلاب, فندق حيوانات, Loving Homes, dog hotel Hong Kong, pet boarding"
+    />
+    <meta name="author" content="Loving Homes" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Loving Homes - فندق الكلاب الفاخر" />
+    <meta property="og:description" content="أفضل رعاية لكلبك في هونج كونج" />
+    <meta
+      property="og:image"
+      content="https://lovinghomes.hk/IMAGES/hero-dog.jpg"
+    />
+    <title>معرض الصور | Loving Homes</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 20px;
+        padding: 20px 0;
+      }
+      .gallery-item {
+        position: relative;
+        overflow: hidden;
+        border-radius: 15px;
+        box-shadow: var(--shadow-sm);
+        height: 250px;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+      }
+      .gallery-item:hover {
+        transform: scale(1.03);
+      }
+      .gallery-item img,
+      .gallery-item video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .gallery-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+        color: white;
+        padding: 20px;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+      .gallery-item:hover .gallery-overlay {
+        opacity: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- التنقل (الهيدر) -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-logo">
+          <div
+            style="
+              width: 35px;
+              height: 35px;
+              background: var(--primary-color);
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              color: white;
+            "
+          >
+            <i class="fas fa-paw"></i>
+          </div>
+          <span>Loving Homes</span>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="services.html">الخدمات</a></li>
+          <li><a href="packages.html">المرافق</a></li>
+          <li><a href="gallery.html" class="active">معرض الصور</a></li>
+          <li><a href="faq.html">الأسئلة الشائعة</a></li>
+          <li><a href="blog.html">مدونة العناية</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+          </button>
+          <div
+            style="
+              width: 40px;
+              height: 40px;
+              border-radius: 50%;
+              background: #f0f0f0;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              color: #777;
+            "
+          >
+            <i class="far fa-user"></i>
+          </div>
+          <a
+            href="packages.html"
+            class="btn btn-primary"
+            style="padding: 10px 24px"
+            >احجز الآن</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- الهيدر -->
+    <header
+      class="section-padding"
+      style="margin-top: 60px; text-align: center; background: #fcfcfc"
+    >
+      <div class="container">
+        <h1 class="heading-font" style="font-size: 3rem; margin-bottom: 20px">
+          معرض الصور
+        </h1>
+        <p
+          style="
+            max-width: 800px;
+            margin: 0 auto;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+          "
+        >
+          شاهد ملامح السعادة والراحة التي يعيشها أصدقاؤنا الأليفين في Loving
+          Homes.
+        </p>
+      </div>
+    </header>
+
+    <!-- المعرض -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <video autoplay muted loop playsinline>
+              <source src="9632689-uhd_4096_2160_24fps.mp4" type="video/mp4" />
+              متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+            <div class="gallery-overlay">فيديو: مرح ولعب الكلاب</div>
+          </div>
+          <div class="gallery-item">
+            <img src="dogs_playing.jpg" alt="Happy Dogs" />
+            <div class="gallery-overlay">لعب ومرح في الهواء الطلق</div>
+          </div>
+          <div class="gallery-item">
+            <img src="dog_smiling.jpg" alt="Luxury Suite" />
+            <div class="gallery-overlay">أجنحة فاخرة مريحة</div>
+          </div>
+          <div class="gallery-item">
+            <img src="dog_sleeping.jpg" alt="Dog Sleeping" />
+            <div class="gallery-overlay">وقت القيلولة والراحة</div>
+          </div>
+          <div class="gallery-item">
+            <img src="dog_smiling.jpg" alt="Smiling Dog" />
+            <div class="gallery-overlay">ابتسامات لا تنتهي</div>
+          </div>
+          <div class="gallery-item">
+            <img src="dog_shower.jpg" alt="Dog Showering" />
+            <div class="gallery-overlay">عناية واستجمام</div>
+          </div>
+          <div class="gallery-item">
+            <img src="dog_sleeping.jpg" alt="Running Dog" />
+            <div class="gallery-overlay">نشاط وحيوية</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- التذييل (الفوتر) -->
+    <footer style="padding: 60px 0; border-top: 1px solid #f0f0f0">
+      <div
+        class="container"
+        style="
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 30px;
+        "
+      >
+        <div class="nav-logo">
+          <div
+            style="
+              width: 30px;
+              height: 30px;
+              background: var(--primary-color);
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              color: white;
+              font-size: 0.8rem;
+            "
+          >
+            <i class="fas fa-paw"></i>
+          </div>
+          <span>Loving Homes</span>
+        </div>
+        <div style="display: flex; gap: 20px; font-size: 1.2rem">
+          <i class="fab fa-instagram" style="color: #777"></i>
+          <i class="fab fa-facebook-f" style="color: #777"></i>
+          <i class="fab fa-whatsapp" style="color: #777"></i>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
